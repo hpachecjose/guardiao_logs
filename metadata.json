@@ -1,0 +1,5 @@
+{
+  "name": "Guardião de Logs - Verificador de Integridade",
+  "description": "Uma ferramenta avançada de segurança para monitoramento de integridade de arquivos (FIM), utilizando hashing SHA-256 para detectar adulterações e modificações não autorizadas em logs do sistema.",
+  "requestFramePermissions": []
+}
